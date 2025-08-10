@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>إنقاذ - إسعاف سيارات الطريق</title>
+  <link rel="stylesheet" href="style88.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    
+    <!-- الشعار -->
+    <div class="logo">
+      <img src="logo11.jpg" alt="شعار إنقاذ">
+      <h2>إنقاذ</h2>
+    </div>
+
+    <h1><i class="fas fa-ambulance"></i> خدمة إسعاف السيارات</h1>
+
+    <form id="helpForm">
+      <label for="name"><i class="fas fa-user"></i> الاسم:</label>
+      <input type="text" id="name" name="name" required />
+
+      <form id="helpForm">
+        <label for="phone"><i class="fas fa-phone"></i> رقم الهاتف:</label>
+        <input type="tel" id="phone" name="phone" placeholder="مثال: 07700000000" required pattern="[0-9]{10,15}" />
+        
+      <label for="issue"><i class="fas fa-tools"></i> نوع المشكلة:</label>
+      <select id="issue" name="issue" required>
+        <option value="">-- اختر المشكلة --</option>
+        <option value="بنشر">🛞 بنشر</option>
+        <option value="نفاد الوقود">⛽ نفاد الوقود</option>
+        <option value="البطارية">🔋 البطارية</option>
+        <option value="محرك لا يعمل">🚗 محرك لا يعمل</option>
+        <option value="أخرى">❓ أخرى</option>
+      </select>
+
+      <button type="button" onclick="sendHelpRequest()">
+        <i class="fas fa-phone-volume"></i> طلب المساعدة
+      </button>
+    </form>
+
+    <!-- زر الاتصال السريع -->
+    <a href="tel:07831685446" class="call-btn">
+      <i class="fas fa-phone"></i> اتصال سريع
+    </a>
+
+    <div id="location"></div>
+    <div id="response"></div>
+  </div>
+
+  <!-- قسم عن الخدمة -->
+  <section class="about">
+    <h2><i class="fas fa-info-circle"></i> عن الخدمة</h2>
+    <p>
+      تطبيق <strong>إنقاذ</strong> يقدم خدمة إسعاف السيارات على الطريق بشكل فوري،
+      سواء كنت تعاني من عطل في المحرك، نفاد الوقود، أو أي مشكلة طارئة.
+      هدفنا هو الوصول إليك في أسرع وقت وضمان سلامتك.
+    </p>
+  </section>
+
+  <!-- قسم التواصل -->
+  <section class="contact">
+    <h2><i class="fas fa-envelope"></i> تواصل معنا</h2>
+    <ul>
+      <li><i class="fas fa-phone"></i> هاتف: <a href="tel:07831685446">07831685446</a></li>
+      <li><i class="fas fa-envelope"></i> بريد: <a href="kasemahamad281@gmail.com">kasemahamad281@gmail.com</a></li>
+    </ul>
+  </section>
+
+  <script src="script77.js"></script>
+</body>
+</html>
